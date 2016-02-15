@@ -44,4 +44,4 @@ MAIL_PASSWORD=null
 MAIL_ENCRYPTION=null
 ```
 
-*Recomendación: en DB_HOST poner **127.0.0.1**, poniendo **localhost** hay comandos para actualizar la db que no me funcionan (desconozco el motivo).*
+Recomendación: en DB_HOST poner **127.0.0.1**, poniendo **localhost** hay comandos para actualizar la db que no me funcionan (desconozco el motivo).
